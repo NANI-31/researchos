@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Python virtualenvs & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+.env.*
+
+# Local storage & build outputs
+storage/
+dist/
+build/
+coverage/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db

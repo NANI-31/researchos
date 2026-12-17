@@ -1,0 +1,68 @@
+[
+  {
+    "key": "mmr_acl_2026",
+    "title": "Cross-Document Diversity via Maximal Marginal Relevance in RAG",
+    "source_type": "crossref",
+    "external_id": "doi:10.1000/mmr-acl-2026",
+    "authors": ["Elena Vance", "Marcus Chen"],
+    "venue": "ACL",
+    "published_at": "2026-04-12",
+    "url": "https://doi.org/10.1000/mmr-acl-2026",
+    "text": "Maximal Marginal Relevance with lambda=0.65 improves multi-hop retrieval recall by 28% across heterogeneous academic corpora. Enforcing a per-source chunk cap prevents single long PDFs from crowding out secondary evidence."
+  },
+  {
+    "key": "mmr_arxiv_conflict",
+    "title": "Precision Tradeoffs of Aggressive Diversity Reranking",
+    "source_type": "arxiv",
+    "external_id": "arxiv:2602.04411",
+    "authors": ["Rohan Patel"],
+    "venue": "arXiv Preprint",
+    "published_at": "2026-05-03",
+    "url": "https://arxiv.org/abs/2602.04411",
+    "text": "However, aggressive diversity weighting below lambda=0.35 lowers top-1 answer precision by 12% on narrow single-fact queries. Dense similarity outperforms MMR when all evidence resides in one canonical specification."
+  },
+  {
+    "key": "citation_emnlp_2025",
+    "title": "Deterministic Quote Verification Eliminates Fabricated RAG Citations",
+    "source_type": "openalex",
+    "external_id": "openalex:W998811",
+    "authors": ["Sofia Lindqvist"],
+    "venue": "EMNLP",
+    "published_at": "2025-11-18",
+    "url": "https://openalex.org/W998811",
+    "text": "Validating synthesized report assertions against exact source_id, chunk_id, and verbatim quote spans catches 100% of fabricated citation indices before publication. Post-generation verification reduces hallucinated references without sacrificing synthesis fluency."
+  },
+  {
+    "key": "judge_neurips_2025",
+    "title": "Calibrating LLM-as-Judge Faithfulness Against Human Annotators",
+    "source_type": "crossref",
+    "external_id": "doi:10.1000/judge-neurips-2025",
+    "authors": ["David Kim", "Priya Nair"],
+    "venue": "NeurIPS",
+    "published_at": "2025-12-01",
+    "url": "https://doi.org/10.1000/judge-neurips-2025",
+    "text": "Pairwise LLM judges achieve 0.86 Spearman correlation with expert annotators on grounded faithfulness benchmarks when provided explicit rubric anchors and retrieved evidence spans."
+  },
+  {
+    "key": "judge_bias_arxiv_2026",
+    "title": "Position and Verbosity Bias in Automated LLM Evaluators",
+    "source_type": "arxiv",
+    "external_id": "arxiv:2603.09912",
+    "authors": ["Lucas Meyer"],
+    "venue": "arXiv Preprint",
+    "published_at": "2026-03-22",
+    "url": "https://arxiv.org/abs/2603.09912",
+    "text": "However, uncalibrated LLM evaluators exhibit worse agreement and fail on verbosity bias, favoring longer answers by 19% even when factual support is lower than concise responses."
+  },
+  {
+    "key": "stale_blog_2019",
+    "title": "Early Keyword Retrieval Heuristics for Document Search",
+    "source_type": "webpage",
+    "external_id": "https://example.org/legacy-bm25-notes",
+    "authors": ["Archive Author"],
+    "venue": "Web Source",
+    "published_at": "2019-06-15",
+    "url": "https://example.org/legacy-bm25-notes",
+    "text": "Legacy BM25 lexical matching retrieves keyword hits without dense semantic embeddings or citation verification checks."
+  }
+]
